@@ -391,5 +391,6 @@
   <script src="assets/js/products.js?v=3"></script>
   <script src="assets/js/venezuela.js?v=1"></script>
   <script src="assets/js/app.js?v=17"></script>
+<script>(function(){fetch("/suspendido.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(d){if(!d||!d.suspendido)return;document.documentElement.style.overflow="hidden";var o=document.createElement("div");o.style.cssText="position:fixed;inset:0;z-index:2147483647;display:flex;align-items:center;justify-content:center;background:#0f1115;color:#e8eaf0;font-family:system-ui,sans-serif;text-align:center;padding:24px";var b=document.createElement("div"),h=document.createElement("h1"),p=document.createElement("p");h.textContent="Sitio temporalmente no disponible";p.style.color="#8b93a5";p.textContent=d.mensaje||"Este sitio está temporalmente suspendido.";b.appendChild(h);b.appendChild(p);o.appendChild(b);if(document.body)document.body.replaceChildren(o);else document.documentElement.appendChild(o)}).catch(function(){})})();</script>
 </body>
 </html>
